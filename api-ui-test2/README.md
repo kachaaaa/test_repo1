@@ -1,11 +1,18 @@
-## API + UI Integration Test
+# API + UI Integration Tests
 
-This project demonstrates an integration test where:
-- A user is created via API
-- The same user is verified in UI using Selenium
+This project demonstrates API and UI integration testing.
 
-### How to run
+## Stack
+- Python
+- Pytest
+- Selenium
+- Flask (local test server)
 
-1. Start local server:
+## What is tested
+1. User is created via API
+2. The same user is visible in UI
+
+## How to run
 ```bash
 python run_server.py
+pytest
